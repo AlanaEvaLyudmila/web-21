@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Рецептики</title>
+</head>
+<body>
+    <h2>Рецепты бабушки Веры</h2>
+    <form id="recipe-form">
+        <input type="text" placeholder="Введите название" id="title">
+        <textarea id="description" placeholder="Описание"></textarea>
+        <textarea id="ingredients" placeholder="Ингредиенты"></textarea>
+        <input type="time" id="time" min="00:00">
+        <select id="difficult">
+            <option value="Легко">Легко</option>
+            <option value="Средне">Средне</option>
+            <option value="Сложно">Сложно</option>
+        </select>
+        <input type="text" id="image" placeholder="Ссылка">
+        <button type="submit">Добавить</button>
+    </form>
+    <div id="recipe-list"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
